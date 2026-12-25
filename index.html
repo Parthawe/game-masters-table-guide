@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Game Masters · Find your table</title>
+  <meta name="description" content="An independent visit planner for Game Masters and Dragon’s Roast Cafe in Pittsburgh. Compare drop-in play, calendar events, and hosted games.">
+  <meta property="og:title" content="Game Masters · Find your table">
+  <meta property="og:description" content="Find the right route into a game night at Game Masters in Pittsburgh. Independent website concept.">
+  <meta property="og:image" content="https://parthawe.github.io/game-masters-table-guide/assets/table.jpg">
+  <meta property="og:image:alt" content="An illustrated felt tabletop with game pieces, a calendar and a cup of coffee.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="frame mast">
+    <a class="brand" href="./">Game Masters<span>Pittsburgh</span></a>
+    <nav aria-label="Main">
+      <a href="#plan">Play</a>
+      <a href="#cafe">Café</a>
+      <a href="#visit">Visit</a>
+    </nav>
+  </header>
+  <main>
+    <section class="frame table" id="plan" aria-labelledby="title">
+      <div class="copy">
+        <h1 id="title">Find your table.</h1>
+        <p class="lede">Drop in for a board game, join an event, or bring a group to play.</p>
+        <fieldset>
+          <legend>How do you want to play?</legend>
+          <input class="sr-only route" type="radio" name="route" id="drop" checked>
+          <label for="drop">Drop in</label>
+          <input class="sr-only route" type="radio" name="route" id="join">
+          <label for="join">Join an event</label>
+          <input class="sr-only route" type="radio" name="route" id="host">
+          <label for="host">Host a game</label>
+          <div class="outcomes">
+            <section class="outcome drop" aria-labelledby="drop-title">
+              <h2 id="drop-title">Pick a game from the shelf.</h2>
+              <p>The $5 per person table fee includes the game library. Bring your own game or try one from the shop. Call to check space if you’re bringing a group.</p>
+              <a class="action" href="tel:+14123674414">Call the shop <span aria-hidden="true">↗</span></a>
+            </section>
+            <section class="outcome join" aria-labelledby="join-title">
+              <h2 id="join-title">See what’s on the calendar.</h2>
+              <p>Choose an event marked open and check its listing for the time, cost and how to join.</p>
+              <a class="action" href="https://gamemasterspgh.com/events/">Browse events <span aria-hidden="true">↗</span></a>
+            </section>
+            <section class="outcome host" aria-labelledby="host-title">
+              <h2 id="host-title">Request a table for your game.</h2>
+              <p>Have your game title, date, time and organizer details ready. The shop reviews each request before it appears on the calendar.</p>
+              <div class="host-actions">
+                <a class="action" href="https://gamemasterspgh.com/events/community/add/">Open the event request <span aria-hidden="true">↗</span></a>
+                <a href="https://gamemasterspgh.com/run-your-game/">Hosting instructions</a>
+              </div>
+            </section>
+          </div>
+        </fieldset>
+      </div>
+      <figure class="art">
+        <div class="art-media">
+          <img width="1220" height="920" src="assets/table.jpg" alt="Original illustration of a tabletop with colorful game pieces, tiles and a cup of coffee.">
+          <canvas hidden aria-label="Illustrative tabletop with the selected play option highlighted"></canvas>
+        </div>
+        <figcaption>
+          <span>Illustrative tabletop</span>
+          <button type="button" class="show-table" aria-pressed="false" hidden>See the table in 3D</button>
+        </figcaption>
+        <div class="table-buttons" role="group" aria-label="3D tabletop options" hidden>
+          <button type="button" data-route="drop" aria-pressed="true">Drop in</button>
+          <button type="button" data-route="join" aria-pressed="false">Join</button>
+          <button type="button" data-route="host" aria-pressed="false">Host</button>
+        </div>
+        <p class="model-status" role="status"></p>
+      </figure>
+    </section>
+    <div class="paper">
+      <div class="frame details">
+        <section id="cafe" aria-labelledby="cafe-title">
+          <h2 id="cafe-title">Dragon’s Roast Cafe</h2>
+          <p>Coffee, tea and Oram’s Donuts at the shop. The café posts its own hours, menu, and contact details.</p>
+          <a href="https://gamemasterspgh.com/cafe/">See the café menu and hours</a>
+        </section>
+        <section id="visit" aria-labelledby="visit-title">
+          <h2 id="visit-title">Visit the shop.</h2>
+          <address>398 Perry Highway<br>Pittsburgh, PA 15229</address>
+          <div class="venue-links">
+            <a href="https://maps.google.com?q=398+Perry+Hwy+Pittsburgh+PA+15229">Get directions</a>
+            <a href="tel:+14123674414">Call 412-367-4414</a>
+            <a href="https://gamemasterspgh.com/events/">Events and holiday hours</a>
+            <a href="https://gamemasterspgh.com/discord">Game Masters Discord</a>
+            <a href="https://gamemasterspgh.com/run-your-game/">Take-home rentals and private parties</a>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="frame foot">
+    <span>Independent website concept by Parth Pawar</span>
+    <a href="https://gamemasterspgh.com/">Official Game Masters site</a>
+  </footer>
+  <script type="module" src="table.js"></script>
+</body>
+</html>
